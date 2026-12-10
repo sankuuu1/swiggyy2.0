@@ -1,0 +1,13 @@
+{
+  "name": "swiggy-share-this-order",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-person campus meal-sharing prototype for the Food for Thought case study.",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

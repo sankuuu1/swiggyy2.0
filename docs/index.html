@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#faf8f4" />
+    <meta
+      name="description"
+      content="Try a campus food-ordering concept. Share the biryani you ordered and let a friend open the same meal in their own editable cart."
+    />
+    <title>Share this order · Swiggy Food campus prototype</title>
+    <link rel="icon" href="./assets/meal-icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/app.css" />
+    <script defer src="./assets/icons.js"></script>
+    <script defer src="./assets/model.js"></script>
+    <script defer src="./assets/views.js"></script>
+    <script defer src="./assets/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="top-inner">
+        <div class="brand">
+          <img src="./assets/meal-icon.svg" width="34" height="34" alt="" /><strong
+            >Swiggy <span>Food</span></strong
+          ><i></i
+          ><span class="project-name"><span class="label-prefix">Campus </span>prototype</span>
+        </div>
+        <div id="header-actions"></div>
+      </div>
+    </header>
+    <main id="app" tabindex="-1"><p class="loading">Opening your meal…</p></main>
+    <dialog id="settings" aria-labelledby="dialog-heading"></dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <noscript
+      ><p>
+        This interactive prototype needs JavaScript. Enable JavaScript and reload to share the meal.
+      </p></noscript
+    >
+  </body>
+</html>
